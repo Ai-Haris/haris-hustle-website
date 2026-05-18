@@ -1,0 +1,12 @@
+/node_modules
+/.next/
+/out/
+/build
+.env*
+.vercel
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.pnp
+.pnp.*
+npm-debug.log*
